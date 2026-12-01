@@ -1,0 +1,8 @@
+PASS same-size edit, deletion and addition: {'added': ['added.txt'], 'deleted': ['remove.txt'], 'modified': ['config.txt']}
+PASS benign text triggers all listed signatures, clean control triggers none
+baseline: mean infected per round across 30 seeds = [1.0, 2.6, 6.5, 15.8, 33.1, 55.7, 71.9, 78.1, 79.6]
+double contact: mean infected per round across 30 seeds = [1.0, 4.0, 15.6, 45.4, 74.1, 79.7, 80.0, 80.0, 80.0]
+segmented: mean infected per round across 30 seeds = [1.0, 3.8, 10.3, 15.0, 15.9, 16.0, 16.0, 16.0, 16.0]
+PASS threshold and minute boundaries: [(0, 'anomaly-fixture', 9), (0, 'batch-backup', 6)]
+The legitimate backup is a false positive for this simple threshold.
+PASS wrote and reloaded SHA-256 file baseline CSV

@@ -1,0 +1,7 @@
+bcrypt==5.0.0
+cryptography==50.0.0
+pefile==2024.8.26
+pillow==13.0.0
+pyotp==2.12.2
+qrcode==8.2
+yara-python==4.5.4

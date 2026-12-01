@@ -1,0 +1,18 @@
+Python 3.12.14 | bcrypt 5.0.0 | PyOTP 2.12.2
+Meter Pass123: 3/6, theoretical estimate 41.7 bits
+Meter MyP@ssw0rd: 5/6, theoretical estimate 65.5 bits
+Meter password: 0/6, theoretical estimate 37.6 bits
+Meter CorrectHorseBatteryStaple: 4/6, theoretical estimate 142.5 bits
+PASS equal unsalted inputs agree, unique salts and different peppers change output
+PASS RFC 6238 SHA-1 test vector at Unix time 59
+MD5             0.000314 ms median per call
+SHA-256         0.000263 ms median per call
+bcrypt cost 12  253.416725 ms median per call
+PASS weak registration rejected
+PASS unknown user
+PASS wrong password
+PASS malformed code
+PASS correct password and code
+PASS replay
+PASS new step
+Generated local teaching QR at private-teaching-qr.png

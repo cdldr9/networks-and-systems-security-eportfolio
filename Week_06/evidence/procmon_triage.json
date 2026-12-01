@@ -1,0 +1,163 @@
+{
+  "python": "3.12.14",
+  "pefile": "2024.8.26",
+  "yara": "4.5.4",
+  "sample": "Procmon.exe",
+  "bytes": 4260144,
+  "hashes": {
+    "md5": "dcf6fa094db38da96926ca0399e80b63",
+    "sha1": "b668c2457efc276ba4e4e42ea6b7e17de335678a",
+    "sha256": "92725ab527576eca667bd9284004a516f32fa6ac6550376b91bb7a54efbe0df8"
+  },
+  "one_bit_change_sha256": "b788c8a9cc934b84e5ae9f45c6a937dc4b57589bbbf7415e02015d5d6255e680",
+  "entry_point_rva": "0xaaa30",
+  "preferred_image_base": "0x400000",
+  "dlls_and_first_five_imports": {
+    "WS2_32.dll": [
+      "gethostbyname",
+      "bind",
+      "getsockname",
+      "closesocket",
+      "accept"
+    ],
+    "VERSION.dll": [
+      "GetFileVersionInfoW",
+      "VerQueryValueW",
+      "GetFileVersionInfoSizeW"
+    ],
+    "COMCTL32.dll": [
+      "ImageList_SetBkColor",
+      "ImageList_ReplaceIcon",
+      "ImageList_DragMove",
+      "ImageList_DragShowNolock",
+      "ImageList_DragEnter"
+    ],
+    "FLTLIB.DLL": [
+      "FilterSendMessage",
+      "FilterGetMessage",
+      "FilterReplyMessage",
+      "FilterConnectCommunicationPort"
+    ],
+    "KERNEL32.dll": [
+      "ExpandEnvironmentStringsW",
+      "GetSystemDirectoryW",
+      "GetCurrentDirectoryW",
+      "AcquireSRWLockExclusive",
+      "ReleaseSRWLockExclusive"
+    ],
+    "USER32.dll": [
+      "GetUpdateRgn",
+      "EqualRect",
+      "FlashWindowEx",
+      "PeekMessageW",
+      "DrawEdge"
+    ],
+    "GDI32.dll": [
+      "SetROP2",
+      "SaveDC",
+      "ExcludeClipRect",
+      "PatBlt",
+      "SetPixel"
+    ],
+    "COMDLG32.dll": [
+      "ChooseColorW",
+      "ChooseFontW",
+      "PrintDlgW",
+      "GetOpenFileNameW",
+      "FindTextW"
+    ],
+    "ADVAPI32.dll": [
+      "RegSetValueExW",
+      "ConvertStringSidToSidW",
+      "FreeSid",
+      "EqualSid",
+      "AllocateAndInitializeSid"
+    ],
+    "SHELL32.dll": [
+      "SHGetSpecialFolderLocation",
+      "ExtractIconExW",
+      "SHGetPathFromIDListW",
+      "CommandLineToArgvW",
+      "SHChangeNotify"
+    ],
+    "ole32.dll": [
+      "CoTaskMemRealloc",
+      "CoTaskMemAlloc",
+      "RegisterDragDrop",
+      "CoTaskMemFree",
+      "OleUninitialize"
+    ],
+    "OLEAUT32.dll": [
+      "SysFreeString",
+      "VariantInit",
+      "VariantClear",
+      "SafeArrayGetLBound",
+      "SafeArrayGetUBound"
+    ],
+    "SHLWAPI.dll": [
+      "SHAutoComplete"
+    ],
+    "UxTheme.dll": [
+      "IsAppThemed",
+      "SetWindowTheme",
+      "IsThemeActive",
+      "IsCompositionActive"
+    ],
+    "dwmapi.dll": [
+      "DwmSetWindowAttribute",
+      "DwmDefWindowProc"
+    ],
+    "ntdll.dll": [
+      "RtlGetVersion"
+    ]
+  },
+  "ascii_strings": 26852,
+  "utf16le_strings": 6891,
+  "first_ten_ascii_strings": [
+    "!This program cannot be run in DOS mode.",
+    "Richa#D",
+    ".text",
+    "`.rdata",
+    "@.data",
+    ".rsrc",
+    "@.reloc",
+    "D$0(7O",
+    "D$ @8O",
+    "D$$\\8O"
+  ],
+  "candidate_urls": [
+    "http://crl.microsoft.com/pki/crl/products/MicRooCerAut2011_2011_03_22.crl0^",
+    "http://crl.microsoft.com/pki/crl/products/MicRooCerAut_2010-06-23.crl0Z",
+    "http://schemas.microsoft.com/SMI/2005/WindowsSettings",
+    "http://www.microsoft.com/pki/certs/MicRooCerAut2011_2011_03_22.crt0",
+    "http://www.microsoft.com/pki/certs/MicRooCerAut_2010-06-23.crt0",
+    "http://www.microsoft.com/pkiops/Docs/Repository.htm0",
+    "http://www.microsoft.com/pkiops/certs/Microsoft%20Code%20Signing%20PCA%202024.crt0",
+    "http://www.microsoft.com/pkiops/certs/Microsoft%20Time-Stamp%20PCA%202010(1).crt0",
+    "http://www.microsoft.com/pkiops/certs/Microsoft%20Windows%20Third%20Party%20Component%20CA%202012.crt0",
+    "http://www.microsoft.com/pkiops/crl/Microsoft%20Code%20Signing%20PCA%202024.crl0m",
+    "http://www.microsoft.com/pkiops/crl/Microsoft%20Time-Stamp%20PCA%202010(1).crl0l",
+    "http://www.microsoft.com/pkiops/crl/Microsoft%20Windows%20Third%20Party%20Component%20CA%202012.crl0",
+    "http://www.microsoft.com/whdc/devtools/debugging/default.mspx",
+    "https://aka.ms/privacy",
+    "https://go.microsoft.com/fwlink/?LinkId=521839",
+    "https://go.microsoft.com/fwlink/?LinkId=521839\\ul0\\cf0}}}}\\f0\\fs20",
+    "https://learn.microsoft.com/en-us/sysinternals/downloads/procmon",
+    "https://microsoft.com/exporting",
+    "https://microsoft.com/exporting}}}}\\f0\\fs19",
+    "https://msdl.microsoft.com/download/symbols",
+    "https://sysinternals.com",
+    "https://www.sysinternals.com",
+    "https://www.sysinternals.com0"
+  ],
+  "candidate_ipv4": [
+    "2.0.0.0",
+    "6.0.0.0"
+  ],
+  "unique_url_count": 23,
+  "unique_ipv4_count": 2,
+  "yara_matches": [
+    "ContainsHTTP"
+  ],
+  "yara_positive_and_negative_controls": "passed"
+}

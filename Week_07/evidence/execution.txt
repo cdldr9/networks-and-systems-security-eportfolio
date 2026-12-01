@@ -1,0 +1,6 @@
+Fixture registration organisation: Example Domain Registrar
+Fixture IP attribution organisation: Example Hosting Provider
+Fixture IPv4: 192.0.2.10
+PASS owned HTTP service reached on loopback: 200 text/plain
+PASS Server header absent, expected service verified from the local source
+PASS same loopback listener refused connections after shutdown

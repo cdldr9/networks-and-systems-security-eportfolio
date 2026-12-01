@@ -1,0 +1,12 @@
+{
+  "source": "Synthetic teaching fixture",
+  "domain": "portfolio.example",
+  "resolved_ipv4": "192.0.2.10",
+  "rdap": {
+    "objectClassName": "domain",
+    "registrar_name": "Example Domain Registrar"
+  },
+  "ip_attribution": {
+    "organisation": "Example Hosting Provider"
+  }
+}

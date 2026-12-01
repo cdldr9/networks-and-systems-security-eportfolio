@@ -1,0 +1,4 @@
+PASS parameter binding handled apostrophe and preserved row filtering
+PASS HTML context rendered special characters as text: <p>Tea &amp; biscuits &lt;large&gt;</p>
+PASS defensive header values in local configuration
+PASS saved and parsed defensive_review.html

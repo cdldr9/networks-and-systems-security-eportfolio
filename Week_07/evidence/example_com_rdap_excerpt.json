@@ -1,0 +1,19 @@
+{
+  "source": "https://rdap.verisign.com/com/v1/domain/example.com",
+  "collected_utc_date": "2026-12-01",
+  "object_class_name": "domain",
+  "dns_name": "EXAMPLE.COM",
+  "status": [
+    "client delete prohibited",
+    "client transfer prohibited",
+    "client update prohibited"
+  ],
+  "registrar_handles": [
+    "376"
+  ],
+  "rdap_conformance": [
+    "rdap_level_0",
+    "icann_rdap_technical_implementation_guide_1",
+    "icann_rdap_response_profile_1"
+  ]
+}
