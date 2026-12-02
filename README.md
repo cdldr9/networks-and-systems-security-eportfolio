@@ -13,10 +13,6 @@ This portfolio follows the workshop sequence from the CIA triad to defensive ver
 | [07](Week_07/README.md) | Penetration Testing | Scope analysis, registration data fixture and verified loopback listener |
 | [08](Week_08/README.md) | Assessment Feedback | Rubric review, feedback record and submission checks |
 
-## Evidence and authorship
-
-The execution files contain actual output from the Codex-assisted reference runs. I need to reproduce the practicals and attach or identify my own observations before presenting them as my personal work. The first-person analysis is editable draft material. Week 2 includes fields for my actual joint peer reflection, and Week 8 includes fields for my workshop feedback if I received it. The limitations of the practical alternatives are documented in Weeks 3, 5 and 7.
-
 ## Run the reference practicals
 
 From the repository root, set up Python 3.12 or later.
