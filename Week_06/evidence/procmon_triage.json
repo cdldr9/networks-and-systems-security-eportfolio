@@ -26,7 +26,7 @@
       "GetFileVersionInfoSizeW"
     ],
     "COMCTL32.dll": [
-      "ImageList_SetBkColor",
+      "ImageList_SetBkColour",
       "ImageList_ReplaceIcon",
       "ImageList_DragMove",
       "ImageList_DragShowNolock",
@@ -60,7 +60,7 @@
       "SetPixel"
     ],
     "COMDLG32.dll": [
-      "ChooseColorW",
+      "ChooseColourW",
       "ChooseFontW",
       "PrintDlgW",
       "GetOpenFileNameW",
@@ -71,7 +71,7 @@
       "ConvertStringSidToSidW",
       "FreeSid",
       "EqualSid",
-      "AllocateAndInitializeSid"
+      "AllocateAndInitialiseSid"
     ],
     "SHELL32.dll": [
       "SHGetSpecialFolderLocation",
@@ -85,7 +85,7 @@
       "CoTaskMemAlloc",
       "RegisterDragDrop",
       "CoTaskMemFree",
-      "OleUninitialize"
+      "OleUninitialise"
     ],
     "OLEAUT32.dll": [
       "SysFreeString",
