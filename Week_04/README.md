@@ -35,7 +35,7 @@ Doubling contact attempts changes the speed of spread, while the segmented scena
 
 The [execution evidence](evidence/execution.txt) shows that both the synthetic anomaly and a legitimate batch backup crossed the threshold. A host at exactly five did not cross it. I would handle the false positive with per-role baselines and a reviewed maintenance calendar. For a learned detector I would use authorised, minimised telemetry, separate training and evaluation periods and track precision and missed detections over time. During a real incident I would identify the first failed control from a timeline. Initial access, missed detection and failure to contain are different problems and can happen in different orders.
 
-To reproduce the lab from the root, I can run `python Week_04/monitor_lab.py`. The script rewrites the baseline using a fresh timestamp. The simulation and events are synthetic. Any group discussion I took part in can be reflected here using my own contribution.
+To reproduce the lab from the root, I can run `python Week_04/monitor_lab.py`. The script rewrites the baseline using a fresh timestamp. The simulation and events are synthetic. 
 
 ## Source
 
