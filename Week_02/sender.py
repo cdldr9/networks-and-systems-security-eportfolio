@@ -2,7 +2,7 @@
 import socket
 from secrets import token_bytes
 
-from cryptography.hazmat.primitives import hashes, serialization
+from cryptography.hazmat.primitives import hashes, serialisation
 from cryptography.hazmat.primitives.asymmetric import padding
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
@@ -16,7 +16,7 @@ OAEP = padding.OAEP(
 
 
 def seal(encoded_public_key, message):
-    public_key = serialization.load_pem_public_key(encoded_public_key)
+    public_key = serialisation.load_pem_public_key(encoded_public_key)
     key = AESGCM.generate_key(bit_length=256)
     nonce = token_bytes(12)
     wrapped = public_key.encrypt(key, OAEP)
