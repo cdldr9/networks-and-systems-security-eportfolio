@@ -2,7 +2,7 @@
 
 I’ve organised my portfolio by workshop. For each week, I explain what I worked on, show a result and link to the code, evidence or longer reflection. I’ve also included my [quiz screenshots](Quizs.md).
 
-[Week 1](#week-1--foundations-of-computer-security) · [Week 2](#week-2--foundations-of-network-security) · [Week 3](#week-3--authentication-and-access-control) · [Week 4](#week-4--malicious-software) · [Week 5](#week-5--web-security) · [Week 6](#week-6--binary-analysis-and-symbolic-execution) · [Week 7](#week-7--penetration-testing) · [Week 8](#week-8--assessment-feedback)
+[Week 1](#week-1--foundations-of-computer-security) · [Week 2](#week-2--foundations-of-network-security) · [Week 3](#week-3--authentication-and-access-control) · [Week 4](#week-4--malicious-software) · [Week 5](#week-5--web-security) · [Week 6](#week-6--binary-analysis-and-symbolic-execution) · [Week 7](#week-7--penetration-testing) 
 
 ## How I organised my portfolio
 
