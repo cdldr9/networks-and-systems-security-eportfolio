@@ -17,8 +17,6 @@ This portfolio follows the workshop sequence from the CIA triad to defensive ver
 
 The execution files contain actual output from the Codex-assisted reference runs. I need to reproduce the practicals and attach or identify my own observations before presenting them as my personal work. The first-person analysis is editable draft material. Week 2 includes fields for my actual joint peer reflection, and Week 8 includes fields for my workshop feedback if I received it. The limitations of the practical alternatives are documented in Weeks 3, 5 and 7.
 
-AI assistance was used to research and draft this portfolio, create the reference scripts and run verification in a separate environment. Before submission, I will record my own contribution and check the module’s AI-use rules.
-
 ## Run the reference practicals
 
 From the repository root, set up Python 3.12 or later.
