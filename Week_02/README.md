@@ -30,7 +30,7 @@ I can explain the difference between successfully decrypting a message and knowi
 
 ## 4. Workshop peer activity
 
-I can use the [peer feedback worksheet](Peer_Feedback.md) alongside my [Week 1 career research](../Week_01/README.md).
+I can use my [Week 1 career research](../Week_01/README.md).
 
 ## Sources
 
