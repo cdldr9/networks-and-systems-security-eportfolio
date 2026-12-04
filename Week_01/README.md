@@ -59,7 +59,7 @@ To achieve this, I plan to analyse more network traffic captures, practise inves
 
 ### How does my NIDS project relate to this career?
 
-My Network Intrusion Detection System (NIDS) project directly relates to my career interests. I developed a Python-based system using Scapy to analyse saved network traffic captures and detect suspicious TCP SYN port-scanning activity.
+My Network Intrusion Detection System (NIDS) project directly relates to my career interests. I developed a Python-based system to analyse saved network traffic captures and detect suspicious TCP SYN port-scanning activity.
 
 Through this project, I strengthened my understanding of network protocols, detection thresholds, security alerts and false positives. I also learnt how detection systems can support security analysts when investigating potentially malicious activity.
 
