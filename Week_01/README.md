@@ -33,6 +33,40 @@ Research snapshot dated **1 December 2026**. The [posting notes](Role_Posting_No
 
 I use employer descriptions to identify stated culture and cite evidence I can verify. CGI’s ownership approach, Capgemini’s published values and Harbour Energy’s careers material inform the comparison. I would use anonymous employee reviews as prompts for interview questions because different teams and locations can offer different experiences.
 
+## Personal Career Reflection
+
+### Which cybersecurity career interests me most?
+
+I am particularly interested in becoming a Cyber Security Analyst, with a focus on network security, threat detection and incident response. I enjoy investigating suspicious network activity, identifying potential vulnerabilities and understanding how organisations can protect their systems against cyber threats.
+
+### Which skills do I already have?
+
+Through my Computer Science (Cybersecurity) degree, I have developed skills in:
+
+- Network traffic analysis and security monitoring.
+- Python programming and problem-solving.
+- TCP/IP protocols and network communication.
+- Vulnerability identification and security analysis.
+- Encryption, authentication and access control.
+- Technical documentation and reporting.
+- Evaluating the effectiveness and limitations of security controls.
+
+### Which skills do I need to improve?
+
+I would like to improve my practical experience with Security Information and Event Management (SIEM) systems, incident response procedures and advanced threat detection techniques.
+
+To achieve this, I plan to analyse more network traffic captures, practise investigating security alerts and develop my understanding of industry-standard security monitoring tools.
+
+### How does my NIDS project relate to this career?
+
+My Network Intrusion Detection System (NIDS) project directly relates to my career interests. I developed a Python-based system using Scapy to analyse saved network traffic captures and detect suspicious TCP SYN port-scanning activity.
+
+Through this project, I strengthened my understanding of network protocols, detection thresholds, security alerts and false positives. I also learnt how detection systems can support security analysts when investigating potentially malicious activity.
+
+One limitation of my system is that it analyses previously captured network traffic rather than monitoring traffic in real time. In future, I would like to extend it to support live monitoring and additional detection techniques.
+
+This project has strengthened my interest in pursuing a career in cyber security operations and threat detection.
+
 ### Skills gap analysis
 
 | Required skill or qualification | I have this skill | Evidence or example | How I will develop it |
