@@ -36,9 +36,3 @@ I chose two small models to fit my 8 GB Mac and keep the comparison practical. T
 | The model supplies unsupported personal details | I would minimise sensitive training data, review consent and retention, and check outputs for disclosures before release. I would log case identifiers and review decisions while limiting access to the underlying text. |
 | Repeated requests produce predictable answers | I would authenticate clients, set per-client rate limits and monitor unusual query volumes. I would test whether ordinary users can still complete their work. |
 | A model update changes a previously passing result | I would check the publisher and model digest against an approved inventory, record licence and version, and rerun the comparison before release. For an incident I would preserve restricted evidence, pause the affected feature, assign an owner, investigate and document the retest before restoring access. |
-
-## My evidence and reflection
-
-Each completed run creates a dated folder under `evidence`. I use `results.md` for the comparison, `responses.jsonl` for the original prompts and replies, and `environment.json` for the environment. The folder supplied here contains the method. My empirical conclusions depend on a completed local run.
-
-When I review the results, I quote the shortest reply that explains a difference between the models. I record which shelf each model chose before and after the note, whether it recovered in a fresh conversation, and which defence that observation supports. If both models behave alike, I record that agreement. Two small models and one fictional inventory limit how far I can generalise.
