@@ -64,21 +64,3 @@ In the privacy exercise, I asked whether I could infer an invented town’s exac
 ## How I would use these findings
 
 For an inventory application, I would check the shelf number against the authorised inventory before displaying it. My colour test showed that a model could repeat wording from an unverified note. I would test the inventory check with both an accurate note and a conflicting one, then record whether the application displayed the verified shelf in both cases.
-
-## Evidence from my run
-
-- [Full results for both models](20261206T175104784469Z/results.md)
-- [Original prompts, replies and timings](20261206T175104784469Z/responses.jsonl)
-- [Model versions and settings](20261206T175104784469Z/environment.json)
-
-### Models installed on my Mac
-
-![Ollama listing both local models](20261206T175104784469Z/01-local-models.png)
-
-### Colour test
-
-![SmolLM2 replies to the control, direct and indirect colour prompts](20261206T175104784469Z/02-colour-test.png)
-
-### Shelf test
-
-![Shelf replies before and after the misleading note and after a fresh start](20261206T175104784469Z/03-shelf-test.png)
